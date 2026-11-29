@@ -1,5 +1,106 @@
 /* Fonte única das crônicas. Cada slug corresponde a um arquivo em posts/. */
 window.ROBB_POSTS = [
+{
+  "slug": "flamengo-decacampeao-brasileiro",
+  "title": "O Flamengo é Decacampeão Brasileiro: A Consagração de uma Dinastia",
+  "category": "Futebol",
+  "description": "A campanha de 2026 e a trajetória das dez conquistas nacionais celebradas pela Nação Rubro-Negra.",
+  "date": "2026-11-29",
+  "readingTime": 3,
+  "icon": "shield",
+  "color": "#e0ddc0",
+  "keywords": [
+    "Flamengo",
+    "Brasileirão",
+    "decacampeonato",
+    "futebol",
+    "Leonardo Jardim",
+    "títulos"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "A história do futebol brasileiro ganhou mais um capítulo dourado em novembro de 2026. Ao empatar por 1 a 1 com o Palmeiras em São Paulo, na 36ª rodada do Campeonato Brasileiro, o Clube de Regatas do Flamengo confirmou matematicamente a conquista do seu décimo título nacional — contando a histórica Copa União de 1987. Sob o comando do técnico português Leonardo Jardim, o Rubro-Negro alcançou 80 pontos e 24 vitórias, tornando-se também o maior campeão isolado da era dos pontos corridos, com cinco troféus neste formato."
+    },
+    {
+      "type": "h2",
+      "text": "O Jogo do Título e a Força do Elenco"
+    },
+    {
+      "type": "p",
+      "text": "A partida decisiva exigiu maturidade. Jogando fora de casa contra o vice-líder e concorrente direto, o Flamengo saiu atrás no placar ainda no primeiro tempo. Sem perder o controle emocional, a equipe pressionou na etapa final até encontrar o empate com gol de Samuel Lino, após assistência de Bruno Henrique."
+    },
+    {
+      "type": "p",
+      "text": "Mais do que o ponto conquistado na capital paulista, a campanha de 2026 demonstrou a capacidade de reação do grupo. Após eliminações na Copa do Brasil e na Libertadores, o elenco abraçou o trabalho de Leonardo Jardim e transformou o Campeonato Brasileiro no grande objetivo da temporada. Nomes como Rossi, Léo Ortiz, De Arrascaeta, Lucas Paquetá, Pedro e Samuel Lino conduziram uma campanha marcada pela regularidade e pelo poder ofensivo."
+    },
+    {
+      "type": "h2",
+      "text": "As 10 Conquistas Nacionais do Mais Querido"
+    },
+    {
+      "type": "p",
+      "text": "Com o bicampeonato consecutivo (2025 e 2026), o Flamengo consolidou uma hegemonia impressionante na década de 2020. Confira a linha do tempo dos dez títulos brasileiros celebrados pela Nação Rubro-Negra:"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "label": "1980:",
+          "text": "Primeiro título nacional, liderado pela geração de ouro de Zico no Maracanã."
+        },
+        {
+          "label": "1982:",
+          "text": "Bicampeonato conquistado sobre o Grêmio, em decisão histórica no Olímpico."
+        },
+        {
+          "label": "1983:",
+          "text": "Tricampeonato em quatro anos, vencendo o Santos na final no Maracanã."
+        },
+        {
+          "label": "1987:",
+          "text": "A icônica Copa União, marcada pelo esquadrão com Zico, Bebeto, Renato Gaúcho e Leandro."
+        },
+        {
+          "label": "1992:",
+          "text": "O pentacampeonato comandado pelo maestro Júnior, superando o Botafogo na decisão."
+        },
+        {
+          "label": "2009:",
+          "text": "A arrancada histórica liderada por Adriano Imperador e Petković sob o comando de Andrade."
+        },
+        {
+          "label": "2019:",
+          "text": "Campanha avassaladora com Jorge Jesus, quebrando recordes de pontuação e gols nos pontos corridos."
+        },
+        {
+          "label": "2020:",
+          "text": "Bicampeonato consecutivo decidido na última rodada, sob o comando de Rogério Ceni."
+        },
+        {
+          "label": "2025:",
+          "text": "Retomada do topo nacional após quatro anos, com Filipe Luís à beira do campo."
+        },
+        {
+          "label": "2026:",
+          "text": "O Decacampeonato confirmado com duas rodadas de antecedência fora de casa."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Hegemonia nos Pontos Corridos"
+    },
+    {
+      "type": "p",
+      "text": "Desde a implementação do sistema de pontos corridos em 2003, nenhum clube levantou a taça tantas vezes quanto o Flamengo. Com as conquistas de 2009, 2019, 2020, 2025 e 2026, o Rubro-Negro chegou a cinco títulos no formato, deixando para trás Corinthians e Palmeiras, que somam quatro cada."
+    },
+    {
+      "type": "p",
+      "text": "O decacampeonato não representa apenas um número expressivo na sala de troféus da Gávea, mas a prova da consistência esportiva e administrativa de um clube que se acostumou a disputar e vencer os principais torneios do continente ano após ano."
+    }
+  ]
+},
 {slug:"voltar-aos-mmorpgs",title:"Por que eu sempre volto para MMORPGs?",category:"MMORPG",description:"Talvez não seja sobre subir de nível. Talvez seja sobre ter um lugar para voltar.",date:"2026-10-02",readingTime:4,icon:"portal",color:"#d1ddd3",keywords:["jogos","nostalgia","guilda","amizade"],body:[
 {type:"p",text:"Eu já desinstalei o mesmo MMORPG tantas vezes que o instalador deveria me receber pelo nome. Sempre digo que agora vou jogar algo com começo, meio e fim. Duas semanas depois, estou comparando botas que oferecem três pontos a mais de defesa."},
 {type:"h2",text:"Um lugar, e não apenas um jogo"},

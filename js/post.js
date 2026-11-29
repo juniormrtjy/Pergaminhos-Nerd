@@ -14,6 +14,11 @@ article.querySelector("[data-post-time]").textContent=post.readingTime+" min de 
 const content=article.querySelector(".post-content"),toc=document.querySelector(".post-toc");let sectionNumber=0;
 content.replaceChildren();
 post.body.forEach(block=>{
+ if(block.type==="list"){
+  const list=el("ul","");
+  block.items.forEach(item=>{const li=el("li","");li.append(el("strong","",item.label),document.createTextNode(" "+item.text));list.append(li);});
+  content.append(list);return;
+ }
  const tag=block.type==="h2"?"h2":block.type==="quote"?"blockquote":"p";const node=el(tag,"",block.text);
  if(tag==="h2"){node.id="capitulo-"+(++sectionNumber);const link=el("a","",block.text);link.href="#"+node.id;toc.append(link);}
  content.append(node);

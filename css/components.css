@@ -5,3 +5,5 @@
 @media(max-width:767px){.compass-button{display:none}}
 
 .npc.tooltip-wrap{display:flex}
+
+.post-content ul{list-style:disc;padding-left:1.5em;margin:20px 0}.post-content li{margin:10px 0;padding-left:.25em}
