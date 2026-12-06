@@ -24,7 +24,7 @@ Abra http://localhost:8000. Live Server do editor ou qualquer servidor estático
 - ouvir.html: sessão de navegação com player persistente do Spotify.
 - js/music-config.js: playlist padrão; js/music.js: entrada opt-in; js/radio.js: sessão musical.
 - css/music.css: botão flutuante e player responsivo.
-- posts/: seis páginas de leitura independentes.
+- posts/: páginas de leitura independentes; atualmente, uma publicação autoral.
 - css/styles.css: tokens, layouts, dia/noite, mapa, header e footer.
 - css/components.css: mural, slots, leitor, formulários e diálogos.
 - css/responsive.css: layouts móveis e redução de movimento.
@@ -54,7 +54,7 @@ Não precisa de workflow de build. Links não apontam para a raiz do domínio. O
 
 ## Adicionar crônicas
 
-1. Duplique posts/pequenas-pausas.html com um novo slug em letras minúsculas, números e hífens.
+1. Duplique posts/a-pessoa-que-quero-ser-nao-precisa-esperar.html com um novo slug em letras minúsculas, números e hífens.
 2. Troque data-post no body pelo novo slug.
 3. Adicione um objeto no começo de ROBB_POSTS em js/posts.js:
 
@@ -81,7 +81,7 @@ Não precisa de workflow de build. Links não apontam para a raiz do domínio. O
 4. Atualize title, meta description e o conteúdo estático da página duplicada. Eles são o fallback sem JavaScript; no uso normal o conteúdo central substitui esse fallback.
 5. Confira se posts/SLUG.html existe.
 
-A home mostra os três primeiros objetos. A Biblioteca ordena por data. Os cards são gerados somente a partir dos dados centrais. Tempo de leitura é uma estimativa editorial. Preserve o slug depois de publicar: ele identifica comentários e favoritos. As seis crônicas são exemplos fictícios.
+A home mostra os três primeiros objetos. A Biblioteca ordena por data. Os cards são gerados somente a partir dos dados centrais. Tempo de leitura é uma estimativa editorial. Preserve o slug depois de publicar: ele identifica comentários e favoritos. Os exemplos de desenvolvimento foram removidos. A publicação atual preserva o texto autoral fornecido.
 
 ## Adicionar categorias e destinos
 

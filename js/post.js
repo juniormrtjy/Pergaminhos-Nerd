@@ -8,23 +8,43 @@ document.title=post.title+" · Pergaminhos Nerd";
 document.querySelector('meta[name="description"]').content=post.description;
 article.querySelector("[data-post-category]").textContent=post.category;
 article.querySelector("h1").textContent=post.title;
-article.querySelector("[data-post-description]").textContent=post.description;
+// Structured inline content preserves emphasis and links without injecting HTML.
+function appendInline(parent,tokens){
+ tokens.forEach(token=>{
+  if(token.type==="text"){parent.append(document.createTextNode(token.text));return;}
+  if(!["strong","em","a"].includes(token.type))return;
+  const node=el(token.type);
+  if(token.type==="a"){
+   try{const target=new URL(token.href);if(target.protocol!=="https:")return;node.href=target.href;}catch{return;}
+  }
+  appendInline(node,token.children||[]);parent.append(node);
+ });
+}
+const description=article.querySelector("[data-post-description]");
+description.replaceChildren();
+if(post.subtitle)appendInline(description,post.subtitle);else description.textContent=post.description;
 const date=article.querySelector("[data-post-date]");date.dateTime=post.date;date.textContent=new Date(post.date+"T12:00:00").toLocaleDateString("pt-BR",{day:"numeric",month:"long",year:"numeric"});
 article.querySelector("[data-post-time]").textContent=post.readingTime+" min de leitura";
 const content=article.querySelector(".post-content"),toc=document.querySelector(".post-toc");let sectionNumber=0;
 content.replaceChildren();
+toc.replaceChildren();
 post.body.forEach(block=>{
+ if(block.type==="hr"){content.append(el("hr"));return;}
  if(block.type==="list"){
   const list=el("ul","");
-  block.items.forEach(item=>{const li=el("li","");li.append(el("strong","",item.label),document.createTextNode(" "+item.text));list.append(li);});
+  block.items.forEach(item=>{const li=el("li","");if(item.inline)appendInline(li,item.inline);else li.append(el("strong","",item.label),document.createTextNode(" "+item.text));list.append(li);});
   content.append(list);return;
  }
- const tag=block.type==="h2"?"h2":block.type==="quote"?"blockquote":"p";const node=el(tag,"",block.text);
- if(tag==="h2"){node.id="capitulo-"+(++sectionNumber);const link=el("a","",block.text);link.href="#"+node.id;toc.append(link);}
+ const tag=["h2","h3"].includes(block.type)?block.type:block.type==="quote"?"blockquote":"p";const node=el(tag);
+ if(block.inline)appendInline(node,block.inline);else node.textContent=block.text;
+ if(tag==="h2"||tag==="h3")node.id=block.id||"capitulo-"+(++sectionNumber);
+ if(tag==="h2"){const link=el("a","",node.textContent);link.href="#"+node.id;toc.append(link);}
  content.append(node);
 });
 const related=document.querySelector("[data-related-posts]");
-window.ROBB_POSTS.filter(p=>p.slug!==slug).slice(0,2).forEach(p=>related.append(card(p)));
+const relatedPosts=window.ROBB_POSTS.filter(p=>p.slug!==slug).slice(0,2);
+related.closest(".related-posts").hidden=relatedPosts.length===0;
+relatedPosts.forEach(p=>related.append(card(p)));
 const save=document.getElementById("save-post");
 function saveLabel(){const isSaved=storage.get("saved",[]).includes(slug);save.textContent=isSaved?"✓ Crônica guardada":"＋ Guardar crônica";save.setAttribute("aria-pressed",String(isSaved));}
 saveLabel();save.addEventListener("click",()=>{const bookmarks=new Set(storage.get("saved",[]));if(bookmarks.has(slug))bookmarks.delete(slug);else bookmarks.add(slug);if(!storage.set("saved",[...bookmarks]))toast("O navegador não permitiu guardar esta crônica.");saveLabel();});

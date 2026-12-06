@@ -33,7 +33,9 @@ function dialog(title, description, icon="chest") {
 function card(post, number) {
  const article=el("article","quest-card");
  const art=el("div","quest-illustration");art.style.setProperty("--card-color",post.color);
- const img=image(post.icon);img.loading="lazy";art.append(el("span","quest-number","REGISTRO "+String(number??window.ROBB_POSTS.indexOf(post)+1).padStart(2,"0")),img);
+ const img=post.cover?el("img","quest-cover"):image(post.icon);
+ if(post.cover){article.classList.add("has-cover");img.src=url(post.cover);img.alt=post.coverAlt;img.width=1672;img.height=941;}
+ img.loading="lazy";art.append(el("span","quest-number","REGISTRO "+String(number??window.ROBB_POSTS.indexOf(post)+1).padStart(2,"0")),img);
  const body=el("div","quest-body");
  const title=el("h3");const titleLink=el("a","",post.title);titleLink.href=url("posts/"+post.slug+".html");title.append(titleLink);
  const meta=el("div","quest-meta");const time=el("time","",new Date(post.date+"T12:00:00").toLocaleDateString("pt-BR",{day:"2-digit",month:"short",year:"numeric"}));time.dateTime=post.date;meta.append(time,el("span","",post.readingTime+" min de leitura"));
@@ -41,7 +43,7 @@ function card(post, number) {
  body.append(el("div","quest-category",post.category),title,el("p","",post.description),meta,link);article.append(art,body);return article;
 }
 window.Realm={url,el,image,storage,toast,dialog,card};
-document.querySelectorAll("[data-post-count]").forEach(node=>node.textContent=window.ROBB_POSTS.length+" crônicas no reino");
+document.querySelectorAll("[data-post-count]").forEach(node=>node.textContent=window.ROBB_POSTS.length+(window.ROBB_POSTS.length===1?" crônica no reino":" crônicas no reino"));
 const header=document.querySelector(".site-header");
 if(header){
  const inner=el("div","container header-inner");const brand=el("a","brand");brand.href=url("index.html");brand.append(image("crest"),el("span","","Pergaminhos Nerd"));brand.setAttribute("aria-label","Pergaminhos Nerd — início");
@@ -73,7 +75,7 @@ if(footer){
  inner.append(identity,places,rest);const bottom=el("div","container footer-bottom");bottom.append(el("span","","© "+new Date().getFullYear()+" Pergaminhos Nerd · Feito de curiosidade e café."));
  const secret=el("button","footer-secret","Todos os caminhos levam a alguma história. ✧");secret.addEventListener("click",()=>dialog("Uma passagem nas margens","Você encontrou uma porta que não aparece no mapa. Do outro lado: um rascunho, um dia livre e a coragem de começar.","leaf"));bottom.append(secret);footer.append(inner,bottom);
 }
-document.querySelectorAll("[data-recent-posts]").forEach(node=>{window.ROBB_POSTS.slice(0,3).forEach(p=>node.append(card(p)));});
+document.querySelectorAll("[data-recent-posts]").forEach(node=>{node.replaceChildren();window.ROBB_POSTS.slice(0,3).forEach(p=>node.append(card(p)));});
 /* NPC easter eggs: interações opcionais, nunca interrompem a navegação. */
 const npcLines={
  guard:["Pode entrar. Não encontramos nada suspeito no seu histórico.","O dragão hoje está de folga. O Wi-Fi continua instável.","Documento? Basta ter uma boa história."],

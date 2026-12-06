@@ -5,6 +5,7 @@ const {el,card,storage}=window.Realm;
 const results=document.getElementById("archive-results");if(!results)return;
 const search=document.getElementById("post-search"),tabs=document.getElementById("category-filters"),year=document.getElementById("year-filter"),month=document.getElementById("month-filter"),saved=document.getElementById("saved-filter"),count=document.getElementById("result-count");
 const normalize=value=>value.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+search.value=new URLSearchParams(location.search).get("q")||"";
 const categories=["Todos",...new Set(window.ROBB_POSTS.map(p=>p.category))];
 const param=new URLSearchParams(location.search).get("categoria");let active=categories.includes(param)?param:"Todos";
 categories.forEach(category=>{const button=el("button","",category);button.type="button";button.setAttribute("aria-pressed",String(active===category));button.addEventListener("click",()=>{active=category;tabs.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b.textContent===active)));const current=new URL(location.href);if(active==="Todos")current.searchParams.delete("categoria");else current.searchParams.set("categoria",active);try{history.replaceState(null,"",current)}catch{}render();});tabs.append(button);});

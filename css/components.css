@@ -7,3 +7,41 @@
 .npc.tooltip-wrap{display:flex}
 
 .post-content ul{list-style:disc;padding-left:1.5em;margin:20px 0}.post-content li{margin:10px 0;padding-left:.25em}
+
+/* Editorial covers and long-form reading, using the existing paper palette. */
+.post-cover{margin:0 0 2rem;border:1px solid var(--line);background:var(--paper-deep)}
+.post-cover img{width:100%;height:auto;aspect-ratio:1672/941;object-fit:cover;image-rendering:auto}
+.post-content h2{margin-top:2.5rem;line-height:1.25}
+.post-content h3{font-size:1.35rem;line-height:1.35;margin:2rem 0 1rem;scroll-margin-top:110px}
+.post-content hr{border:0;border-top:1px solid var(--line);margin:2.5rem 0}
+.post-content a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;color:var(--forest)}
+.post-content a:hover{color:var(--wine)}
+.post-content li{margin-bottom:1.1rem}
+.post-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:2rem;font-size:.875rem}
+.post-tags a{padding:5px 10px;border:1px solid var(--line);background:var(--paper-deep);overflow-wrap:anywhere}
+.post-tags a:hover{border-color:var(--forest)}
+.post-chapters summary{font-size:.875rem;cursor:pointer;margin-top:1.5rem;color:var(--forest)}
+.post-chapters .post-toc{max-height:45vh;overflow:auto;overscroll-behavior:contain;padding:4px}
+.post-chapters .post-toc a{font-size:.875rem;line-height:1.5}
+.has-cover .quest-illustration:before,.has-cover .quest-illustration:after,.has-cover .quest-number{display:none}
+.has-cover .quest-illustration .quest-cover{width:100%;height:100%;object-fit:cover;object-position:40% center;image-rendering:auto;filter:none}
+.quest-grid>.has-cover:only-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.quest-grid>.has-cover:only-child .quest-illustration{height:100%;min-height:270px;border-right:1px solid var(--line);border-bottom:0}
+.quest-grid>.has-cover:only-child .quest-body{padding:clamp(22px,3vw,40px);min-width:0}
+.has-cover .quest-body h3{font-size:clamp(25px,2.7vw,36px);line-height:1.2}
+.has-cover .quest-body>p{font-size:1rem}
+.has-cover .quest-meta{font-size:.8125rem;flex-wrap:wrap}
+.has-cover .quest-body .text-link{font-size:.875rem}
+.post-book .post-byline{font-size:.8125rem}
+@media(max-width:767px){
+ .post-chapters .post-toc{display:flex;max-height:none}
+ .post-book .post-content{font-size:1.125rem;line-height:1.85}
+ .post-book h1{overflow-wrap:break-word}
+ .quest-grid>.has-cover:only-child{grid-template-columns:1fr}
+ .quest-grid>.has-cover:only-child .quest-illustration{height:auto;min-height:0;aspect-ratio:16/9;border-right:0;border-bottom:1px solid var(--line)}
+}
+@media(min-width:768px) and (max-width:900px){
+ body[data-page="post"] .post-layout{grid-template-columns:minmax(0,1fr)}
+ body[data-page="post"] .post-aside{position:static;margin-top:1.5rem}
+ .post-chapters .post-toc{max-height:none}
+}
