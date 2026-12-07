@@ -2,23 +2,23 @@
 window.ROBB_POSTS = [
   {
     "slug": "a-pessoa-que-quero-ser-nao-precisa-esperar",
-    "title": "A pessoa que quero ser não precisa esperar",
+    "title": "Quando melhorar de vida não significa melhorar como pessoa",
     "author": "Paulo / Robb",
     "category": "Cotidiano",
-    "description": "Uma reflexão sobre autoestima contingente, transformação pessoal e a influência das circunstâncias externas sobre quem somos.",
+    "description": "Uma reflexão sobre autoestima contingente, identidade, caráter e a dependência das circunstâncias externas.",
     "subtitle": [
       {
         "type": "em",
         "children": [
           {
             "type": "text",
-            "text": "Uma reflexão sobre autoestima contingente, transformação pessoal e a influência das circunstâncias externas sobre quem somos."
+            "text": "Uma reflexão sobre autoestima contingente, identidade, caráter e a dependência das circunstâncias externas."
           }
         ]
       }
     ],
     "date": "2026-12-06",
-    "readingTime": 13,
+    "readingTime": 15,
     "icon": "leaf",
     "color": "#e4d8bf",
     "keywords": [
@@ -36,7 +36,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Recentemente, assisti a um vídeo que me fez refletir sobre algumas questões pessoais. O conteúdo, aparentemente despretensioso, acabou despertando em mim uma discussão sobre autoestima, personalidade e a maneira como condicionamos nosso desenvolvimento pessoal às circunstâncias da vida."
+            "text": "Um vídeo que registra a transformação física de uma jovem oferece um ponto de partida interessante para uma reflexão sobre o comportamento humano."
           }
         ]
       },
@@ -45,7 +45,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "O vídeo começa mostrando uma garota alguns anos atrás. Ela estava acima do peso e, contrariando as expectativas que os padrões sociais muitas vezes nos levam a construir, demonstrava uma confiança admirável. Dançava, sorria, exibia o próprio corpo e parecia não estar preocupada com os possíveis julgamentos sobre sua aparência."
+            "text": "Nas primeiras imagens, registradas alguns anos antes, a jovem estava acima do peso. Apesar de não corresponder aos padrões de beleza predominantes, demonstrava confiança, espontaneidade e alegria. Dançava, sorria e exibia o próprio corpo sem aparentar grande preocupação com os possíveis julgamentos sobre sua aparência."
           }
         ]
       },
@@ -54,7 +54,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Em uma sociedade que frequentemente associa a beleza à autoestima, seria fácil presumir que aquela garota se sentiria insegura ou desconfortável com o próprio corpo."
+            "text": "Em uma sociedade que frequentemente associa a beleza à autoestima, seria fácil presumir que alguém distante desses padrões apresentaria maior insegurança ou desconforto com a própria imagem."
           }
         ]
       },
@@ -63,7 +63,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Mas não era isso que suas imagens transmitiam."
+            "text": "Entretanto, não era isso que aquelas imagens transmitiam."
           }
         ]
       },
@@ -72,17 +72,67 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "E foi justamente essa contradição entre a expectativa e a realidade que me fez olhar para mim mesmo."
+            "text": "Na segunda parte do vídeo, a jovem aparece após uma significativa transformação física. Seu corpo havia mudado e se aproximado consideravelmente dos padrões estéticos socialmente valorizados."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "O aspecto mais interessante, porém, não era aquilo que havia mudado, mas aquilo que aparentemente permanecera intacto."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Ela continuava dançando, sorrindo e demonstrando a mesma espontaneidade. A confiança que apresentava depois da transformação já parecia existir antes dela."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Naturalmente, um vídeo representa apenas um pequeno recorte da realidade de alguém. Não é possível conhecer toda a trajetória emocional daquela jovem ou determinar como sua relação com o próprio corpo se desenvolveu."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Ainda assim, o contraste entre as imagens permite levantar uma questão importante:"
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "strong",
+            "children": [
+              {
+                "type": "text",
+                "text": "Até que ponto as pessoas confundem a transformação de suas circunstâncias com a transformação de quem são?"
+              }
+            ]
           }
         ]
       },
       {
         "type": "h2",
-        "text": "A ilusão de que tudo mudará quando algo mudar",
+        "text": "A autoestima condicionada às circunstâncias",
         "inline": [
           {
             "type": "text",
-            "text": "A ilusão de que tudo mudará quando algo mudar"
+            "text": "A autoestima condicionada às circunstâncias"
           }
         ],
         "id": "capitulo-1"
@@ -92,7 +142,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Durante muito tempo, acreditei que determinadas conquistas pessoais seriam capazes de transformar quem eu sou."
+            "text": "É comum atribuir às conquistas externas um poder de transformação pessoal que elas não necessariamente possuem."
           }
         ]
       },
@@ -101,7 +151,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Pensava que, ao conquistar uma posição profissional melhor, desenvolver um corpo mais bonito, alcançar estabilidade financeira ou adquirir determinado reconhecimento social, naturalmente me tornaria uma pessoa mais confiante, agradável e feliz."
+            "text": "Um corpo mais bonito, uma posição profissional privilegiada, uma condição financeira favorável ou determinado reconhecimento social são frequentemente imaginados como caminhos para uma personalidade mais confiante, agradável e feliz."
           }
         ]
       },
@@ -110,7 +160,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Era como se existisse uma versão melhor de mim esperando do outro lado de todas essas conquistas."
+            "text": "Existe, nessa maneira de pensar, uma espécie de promessa: quando determinadas condições forem finalmente alcançadas, uma versão melhor de si mesmo surgirá naturalmente."
           }
         ]
       },
@@ -119,16 +169,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "O que eu não percebia era que estava atribuindo às circunstâncias externas a responsabilidade por um desenvolvimento que também precisava acontecer internamente."
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "inline": [
-          {
-            "type": "text",
-            "text": "A psicologia possui um conceito que ajuda a compreender parte desse comportamento: a "
+            "text": "A psicologia oferece uma perspectiva interessante sobre esse comportamento por meio do conceito de "
           },
           {
             "type": "strong",
@@ -163,7 +204,20 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Em 2001, as psicólogas Jennifer Crocker e Connie Wolfe publicaram um trabalho sobre as contingências do valor pessoal, investigando como nossa autoestima pode depender do sucesso ou do fracasso em determinados domínios da vida, como aparência, desempenho e aprovação social."
+            "text": "Em 2001, Jennifer Crocker e Connie Wolfe publicaram o trabalho "
+          },
+          {
+            "type": "em",
+            "children": [
+              {
+                "type": "text",
+                "text": "Contingencies of Self-Worth"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": ", no qual investigaram como o senso de valor pessoal pode estar condicionado ao sucesso ou ao fracasso em determinados domínios da vida."
           }
         ]
       },
@@ -172,7 +226,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Em outras palavras, podemos estabelecer condições para nos considerarmos suficientemente bons."
+            "text": "A aparência física, a aprovação social, o desempenho e a competência podem funcionar como fontes de validação pessoal."
           }
         ]
       },
@@ -181,7 +235,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Preciso ter determinada aparência para me sentir confiante. Preciso alcançar determinado reconhecimento para me sentir relevante. Preciso conquistar alguma coisa para acreditar que tenho valor."
+            "text": "Quando alguém condiciona seu valor a esses fatores, acontecimentos externos passam a exercer uma influência significativa sobre a maneira como essa pessoa se enxerga."
           }
         ]
       },
@@ -190,7 +244,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "O problema não está necessariamente em desejar essas conquistas ou sentir satisfação ao alcançá-las. Está em permitir que elas se tornem condições indispensáveis para a maneira como nos enxergamos."
+            "text": "Uma conquista profissional pode produzir uma sensação de relevância. Uma transformação física pode aumentar a confiança. Um elogio pode fortalecer temporariamente a percepção de valor pessoal."
           }
         ]
       },
@@ -199,17 +253,44 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Comecei a perceber que, durante muito tempo, não estava apenas perseguindo objetivos pessoais. Estava esperando que esses objetivos resolvessem questões internas que eu ainda não havia aprendido a enfrentar."
+            "text": "Entretanto, quando essas fontes de validação desaparecem ou são ameaçadas, a autoestima também pode sofrer alterações."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "O problema não está necessariamente em desejar reconhecimento, melhorar a aparência ou sentir satisfação diante de uma conquista. Esses desejos fazem parte da experiência humana."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "A questão está no grau de dependência estabelecido entre essas circunstâncias e a percepção do próprio valor."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Uma coisa é permitir que as conquistas acrescentem algo à autoestima. Outra é transformá-las em condições indispensáveis para que ela exista."
           }
         ]
       },
       {
         "type": "h2",
-        "text": "A confiança emprestada das circunstâncias",
+        "text": "A confiança emprestada",
         "inline": [
           {
             "type": "text",
-            "text": "A confiança emprestada das circunstâncias"
+            "text": "A confiança emprestada"
           }
         ],
         "id": "capitulo-2"
@@ -219,7 +300,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Consigo identificar esse comportamento em situações bastante simples do meu cotidiano."
+            "text": "A influência das circunstâncias externas pode ser percebida em situações aparentemente banais do cotidiano."
           }
         ]
       },
@@ -228,7 +309,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Quando estou bem vestido, por exemplo, minha confiança aumenta consideravelmente. Minha postura muda, minha disposição para conversar melhora e, em determinadas ocasiões, até meu humor se transforma."
+            "text": "Uma pessoa que veste uma roupa que considera elegante, por exemplo, pode apresentar uma mudança significativa de comportamento. Sua postura se modifica, a disposição para conversar aumenta e até mesmo seu humor pode melhorar."
           }
         ]
       },
@@ -237,7 +318,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "A psicologia investiga parte dessa relação por meio de um conceito chamado "
+            "text": "Parte dessa relação entre vestimenta e comportamento é investigada por um conceito conhecido como "
           },
           {
             "type": "strong",
@@ -272,7 +353,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "A ideia é que as roupas que utilizamos, juntamente com os significados simbólicos que atribuímos a elas, podem influenciar nossos processos psicológicos. Embora os estudos sobre o fenômeno apresentem limitações e resultados que nem sempre são consistentes, essa relação entre vestimenta e comportamento oferece uma perspectiva interessante sobre experiências como a minha."
+            "text": "A proposta investiga como as roupas utilizadas e os significados simbólicos atribuídos a elas podem influenciar determinados processos psicológicos."
           }
         ]
       },
@@ -281,7 +362,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Não há necessariamente algo errado em sentir-se mais confiante quando estamos satisfeitos com nossa aparência."
+            "text": "Embora existam limitações nas evidências e dificuldades na reprodução de alguns resultados, o conceito oferece uma perspectiva relevante sobre a relação entre aparência, percepção e comportamento."
           }
         ]
       },
@@ -290,7 +371,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "O que me incomoda é perceber o quanto, em determinadas situações, permito que essa confiança circunstancial determine a maneira como me comporto."
+            "text": "É possível imaginar as roupas, nesse contexto, como uma espécie de armadura psicológica."
           }
         ]
       },
@@ -299,7 +380,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "É como se eu estivesse tomando autoestima emprestada do ambiente."
+            "text": "Ao utilizá-las, determinadas pessoas encontram condições favoráveis para manifestar características que gostariam de apresentar com maior frequência: confiança, sociabilidade, desenvoltura e bom humor."
           }
         ]
       },
@@ -308,7 +389,20 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Uma espécie de armadura psicológica que me permite experimentar, temporariamente, uma versão de mim mesmo que gostaria de desenvolver de maneira mais consistente."
+            "text": "Metaforicamente, trata-se de uma "
+          },
+          {
+            "type": "strong",
+            "children": [
+              {
+                "type": "text",
+                "text": "confiança emprestada das circunstâncias"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "."
           }
         ]
       },
@@ -317,7 +411,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Mas o que acontece quando retiro essa armadura?"
+            "text": "Não significa que essa confiança seja falsa. O comportamento manifestado naquele momento também faz parte das possibilidades daquela pessoa."
           }
         ]
       },
@@ -326,7 +420,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Se habitualmente sou uma pessoa mal-humorada, mas me torno extremamente agradável quando estou bem vestido, será que realmente me tornei uma pessoa melhor? Ou apenas encontrei uma circunstância favorável para me comportar dessa maneira?"
+            "text": "O questionamento surge quando existe uma dependência excessiva das condições que permitem sua manifestação."
           }
         ]
       },
@@ -335,7 +429,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Quando essa circunstância desaparecer, o que permanecerá?"
+            "text": "Se alguém habitualmente mal-humorado se torna extremamente agradável quando está satisfeito com a própria aparência, ocorreu uma transformação pessoal ou apenas uma alteração circunstancial de comportamento?"
           }
         ]
       },
@@ -344,7 +438,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "A confiança que experimento nesses momentos não é necessariamente falsa. Ela também faz parte de mim. O que me questiono é por que preciso de condições tão específicas para manifestá-la."
+            "text": "Quando a roupa é retirada, os elogios deixam de acontecer e o ambiente volta à normalidade, o que permanece?"
           }
         ]
       },
@@ -353,7 +447,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Não quero deixar de aproveitar os estímulos positivos que o mundo exterior me oferece. Quero apenas que eles funcionem como complementos da minha confiança, e não como seus únicos pilares."
+            "text": "Os estímulos externos podem funcionar como instrumentos úteis para desenvolver confiança. Entretanto, existe uma diferença entre utilizá-los como apoio e transformá-los na única sustentação dessa confiança."
           }
         ]
       },
@@ -373,7 +467,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Existe uma distinção na psicologia da personalidade que considero particularmente interessante para essa reflexão: a diferença entre "
+            "text": "A psicologia da personalidade estabelece uma distinção importante entre "
           },
           {
             "type": "strong",
@@ -395,7 +489,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Os estados representam manifestações momentâneas de determinadas características. Os traços, por sua vez, descrevem padrões relativamente duradouros, observados ao longo do tempo e em diferentes situações."
+            "text": "Os estados representam manifestações momentâneas de determinadas características, enquanto os traços descrevem padrões relativamente duradouros de comportamento, pensamento e experiência emocional."
           }
         ]
       },
@@ -404,7 +498,25 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Posso estar comunicativo em determinado momento sem apresentar uma tendência habitual à extroversão. Posso estar extremamente bem-humorado em uma ocasião sem que isso represente minha disposição cotidiana."
+            "text": "Uma pessoa pode apresentar um comportamento extrovertido em determinada ocasião sem possuir uma tendência habitual à extroversão."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Pode experimentar um estado de alegria intensa sem apresentar uma disposição predominantemente positiva."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Pode demonstrar grande confiança em um ambiente específico e sentir-se profundamente insegura em outros contextos."
           }
         ]
       },
@@ -426,7 +538,7 @@ window.ROBB_POSTS = [
           },
           {
             "type": "text",
-            "text": ", desenvolvida pelos psicólogos William Fleeson e Eranda Jayawickreme, procura compreender justamente a relação entre essas manifestações momentâneas e os padrões mais estáveis da personalidade."
+            "text": ", desenvolvida pelos psicólogos William Fleeson e Eranda Jayawickreme, procura integrar essas manifestações momentâneas aos padrões mais estáveis da personalidade."
           }
         ]
       },
@@ -435,7 +547,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Essa perspectiva me ajuda a distinguir duas coisas que, durante muito tempo, tratei como equivalentes: a mudança circunstancial do meu comportamento e uma transformação mais duradoura da minha personalidade."
+            "text": "Essa perspectiva ajuda a compreender por que uma mudança temporária de comportamento não representa, necessariamente, uma transformação duradoura."
           }
         ]
       },
@@ -444,7 +556,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Estar feliz porque algo bom aconteceu não significa necessariamente que desenvolvi uma disposição mais positiva diante da vida."
+            "text": "Estar feliz porque algo bom aconteceu não significa ter desenvolvido uma disposição mais positiva diante da vida."
           }
         ]
       },
@@ -453,7 +565,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Estar confiante porque recebi um elogio não significa que construí uma autoconfiança capaz de sobreviver à ausência de reconhecimento."
+            "text": "Sentir-se confiante após receber um elogio não significa possuir uma autoconfiança capaz de sobreviver à ausência de reconhecimento."
           }
         ]
       },
@@ -462,7 +574,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "E ser agradável quando tudo está dando certo não significa que aprendi a lidar com minhas frustrações sem descontá-las nas pessoas ao meu redor."
+            "text": "Comportar-se de maneira agradável quando tudo está dando certo não significa ter desenvolvido a capacidade de lidar com frustrações sem descontá-las nas outras pessoas."
           }
         ]
       },
@@ -471,7 +583,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Isso não diminui a importância dos momentos positivos. Apenas me faz perceber que aquilo que desejo desenvolver vai além deles."
+            "text": "Entretanto, estados momentâneos também não devem ser desprezados. A repetição de determinados comportamentos, acompanhada de aprendizado e desenvolvimento psicológico, pode contribuir para mudanças mais consistentes."
           }
         ]
       },
@@ -480,7 +592,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Não quero somente experimentar determinados estados emocionais. Quero cultivar qualidades que se manifestem com maior frequência e consistência, inclusive quando as circunstâncias não forem particularmente favoráveis."
+            "text": "A questão, portanto, não é negar a importância das experiências positivas, mas distinguir aquilo que elas despertam temporariamente daquilo que passa a integrar, de maneira mais estável, a personalidade e o caráter."
           }
         ]
       },
@@ -500,7 +612,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Voltando ao vídeo, a garota havia emagrecido e conquistado um corpo muito mais próximo dos padrões de beleza socialmente valorizados."
+            "text": "Retomando o exemplo da jovem apresentada no início deste texto, sua transformação física parece ter oferecido um novo contexto para a manifestação de características que já estavam presentes."
           }
         ]
       },
@@ -509,7 +621,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Mas o que mais me impressionou não foi sua transformação física."
+            "text": "A espontaneidade não surgiu necessariamente com o emagrecimento. A alegria não parecia ser uma consequência exclusiva da transformação corporal. A confiança já era perceptível nas imagens anteriores."
           }
         ]
       },
@@ -518,43 +630,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Foi aquilo que aparentemente permaneceu intacto."
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "inline": [
-          {
-            "type": "text",
-            "text": "Ela continuava dançando, sorrindo e demonstrando a mesma espontaneidade das imagens anteriores. A confiança que apresentava depois de emagrecer já parecia estar presente antes da transformação."
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "inline": [
-          {
-            "type": "text",
-            "text": "Obviamente, não conheço toda a sua história. Não tenho como saber quais dificuldades enfrentou, como se sentia em relação ao próprio corpo ou quais transformações psicológicas aconteceram durante aquele período."
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "inline": [
-          {
-            "type": "text",
-            "text": "Um vídeo é apenas um pequeno recorte da realidade de alguém."
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "inline": [
-          {
-            "type": "text",
-            "text": "Ainda assim, aquelas imagens me fizeram pensar no que gosto de chamar de "
+            "text": "Essa observação permite desenvolver uma hipótese interessante: o "
           },
           {
             "type": "strong",
@@ -576,7 +652,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Talvez algumas conquistas funcionem menos como criadoras de uma nova personalidade e mais como amplificadoras de características que já possuímos."
+            "text": "Em determinadas situações, uma conquista pode funcionar menos como criadora de uma nova personalidade e mais como amplificadora de características preexistentes."
           }
         ]
       },
@@ -585,7 +661,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "O dinheiro pode ampliar nossas possibilidades. O reconhecimento pode nos oferecer maior influência. Uma transformação física pode nos proporcionar novas experiências e modificar a maneira como somos percebidos socialmente."
+            "text": "O dinheiro amplia possibilidades. O reconhecimento oferece maior influência. Uma posição profissional elevada proporciona autoridade. Uma transformação física pode modificar a maneira como alguém é percebido e tratado socialmente."
           }
         ]
       },
@@ -594,7 +670,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Mas nenhuma dessas coisas garante, por si só, que nos tornaremos mais generosos, humildes, pacientes ou emocionalmente equilibrados."
+            "text": "Essas novas condições podem favorecer a manifestação de diferentes características, sejam elas positivas ou negativas."
           }
         ]
       },
@@ -603,7 +679,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "As conquistas também podem nos transformar, naturalmente. Seria equivocado ignorar a influência das experiências e das condições materiais sobre nossa personalidade. Mas não podemos presumir que essa transformação acontecerá necessariamente na direção que desejamos."
+            "text": "Uma pessoa generosa pode encontrar, na prosperidade financeira, novas oportunidades para exercer sua generosidade. Uma pessoa excessivamente preocupada com status pode encontrar nessa mesma prosperidade novos instrumentos para alimentar sua necessidade de superioridade."
           }
         ]
       },
@@ -612,7 +688,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "No caso daquela garota, o novo corpo parecia ter oferecido um novo palco para uma alegria que já existia."
+            "text": "O mesmo raciocínio pode ser aplicado à beleza, ao poder e ao reconhecimento."
           }
         ]
       },
@@ -621,7 +697,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Ela não havia esperado alcançar uma aparência socialmente desejável para se permitir dançar, sorrir ou demonstrar confiança."
+            "text": "Isso não significa que as circunstâncias sejam incapazes de modificar a personalidade. As experiências de vida, as relações sociais e as condições materiais podem produzir transformações psicológicas significativas."
           }
         ]
       },
@@ -630,17 +706,49 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "E isso me fez questionar quantas vezes adiei meu desenvolvimento interior enquanto esperava por mudanças exteriores."
+            "text": "Entretanto, não existe garantia de que essas transformações ocorrerão na direção desejada."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Uma ascensão profissional não produz automaticamente humildade. Uma melhora financeira não garante generosidade. Uma transformação estética não assegura maturidade emocional."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "strong",
+            "children": [
+              {
+                "type": "text",
+                "text": "Conquistar novas possibilidades não é o mesmo que desenvolver a capacidade de utilizá-las de maneira saudável."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Talvez seja justamente por isso que o desenvolvimento interior mereça atenção tanto antes quanto depois das grandes conquistas."
           }
         ]
       },
       {
         "type": "h2",
-        "text": "A procrastinação da transformação pessoal",
+        "text": "A armadilha de esperar pelo futuro",
         "inline": [
           {
             "type": "text",
-            "text": "A procrastinação da transformação pessoal"
+            "text": "A armadilha de esperar pelo futuro"
           }
         ],
         "id": "capitulo-5"
@@ -650,7 +758,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Existe uma armadilha na maneira como projetamos nossa felicidade no futuro."
+            "text": "Existe uma tendência humana de projetar determinados estados emocionais em acontecimentos futuros."
           }
         ]
       },
@@ -659,7 +767,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Quando eu conquistar aquele emprego, serei mais tranquilo."
+            "text": "Quando alcançar aquele cargo, haverá mais tranquilidade."
           }
         ]
       },
@@ -668,7 +776,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Quando eu tiver o corpo que desejo, serei mais confiante."
+            "text": "Quando conquistar o corpo ideal, haverá mais confiança."
           }
         ]
       },
@@ -677,7 +785,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Quando minha situação financeira melhorar, serei mais agradável."
+            "text": "Quando a situação financeira melhorar, haverá mais felicidade."
           }
         ]
       },
@@ -686,7 +794,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Quando meus problemas forem resolvidos, finalmente conseguirei aproveitar a vida."
+            "text": "Quando os problemas forem resolvidos, finalmente será possível aproveitar a vida."
           }
         ]
       },
@@ -695,16 +803,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "É como se estivéssemos constantemente negociando com o futuro a possibilidade de sermos pessoas melhores no presente."
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "inline": [
-          {
-            "type": "text",
-            "text": "A psicologia oferece outra perspectiva interessante sobre esse comportamento por meio dos estudos sobre "
+            "text": "Essa maneira de pensar pode ser compreendida, em parte, por meio dos estudos sobre "
           },
           {
             "type": "strong",
@@ -739,7 +838,16 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Os pesquisadores Timothy Wilson e Daniel Gilbert investigaram nossa capacidade de antecipar como nos sentiremos diante de acontecimentos futuros. Um dos fenômenos identificados nesse campo é o "
+            "text": "Os psicólogos Timothy Wilson e Daniel Gilbert investigaram como as pessoas antecipam suas reações emocionais diante de acontecimentos futuros."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Um dos fenômenos estudados nesse campo é o "
           },
           {
             "type": "strong",
@@ -765,7 +873,7 @@ window.ROBB_POSTS = [
           },
           {
             "type": "text",
-            "text": "): a tendência de superestimar a intensidade e a duração das consequências emocionais de determinados acontecimentos."
+            "text": "), que descreve a tendência de superestimar a intensidade ou a duração das consequências emocionais de determinados acontecimentos."
           }
         ]
       },
@@ -774,7 +882,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Podemos imaginar que uma conquista produzirá uma transformação muito mais profunda e duradoura do que aquela que efetivamente experimentaremos."
+            "text": "Em outras palavras, as pessoas podem imaginar que uma conquista produzirá uma transformação emocional muito mais profunda e duradoura do que aquela que efetivamente experimentarão."
           }
         ]
       },
@@ -783,7 +891,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Uma ideia relacionada a isso é popularmente conhecida como "
+            "text": "Uma ideia relacionada a esse fenômeno é conhecida popularmente como "
           },
           {
             "type": "strong",
@@ -796,7 +904,20 @@ window.ROBB_POSTS = [
           },
           {
             "type": "text",
-            "text": ": a expectativa de que, ao alcançar determinado destino, finalmente encontraremos a felicidade que procurávamos."
+            "text": " ("
+          },
+          {
+            "type": "em",
+            "children": [
+              {
+                "type": "text",
+                "text": "arrival fallacy"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "), expressão difundida por Tal Ben-Shahar para descrever a expectativa de encontrar uma felicidade duradoura ao alcançar determinado objetivo."
           }
         ]
       },
@@ -805,7 +926,20 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Mas a vida dificilmente funciona como uma sucessão de problemas que, uma vez resolvidos, nos conduzem a um estado permanente de satisfação."
+            "text": "A essa discussão também se relaciona o conceito de "
+          },
+          {
+            "type": "strong",
+            "children": [
+              {
+                "type": "text",
+                "text": "adaptação hedônica"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": ": a tendência de parte das mudanças emocionais produzidas por novas circunstâncias diminuir à medida que essas circunstâncias se tornam familiares."
           }
         ]
       },
@@ -814,7 +948,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Novos desejos aparecem. Novas dificuldades surgem. Aquilo que antes parecia extraordinário pode tornar-se parte da nossa normalidade."
+            "text": "Aquilo que inicialmente parecia extraordinário pode, com o passar do tempo, transformar-se em parte da normalidade."
           }
         ]
       },
@@ -823,7 +957,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "E, enquanto isso, continuamos esperando."
+            "text": "O emprego desejado torna-se rotina. A conquista financeira estabelece um novo padrão de consumo. A transformação física deixa de representar uma novidade cotidiana."
           }
         ]
       },
@@ -832,7 +966,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Comecei a enxergar esse comportamento como uma espécie de procrastinação da transformação pessoal."
+            "text": "Novos desejos aparecem, novas expectativas são construídas e outras insatisfações podem ocupar o espaço das anteriores."
           }
         ]
       },
@@ -841,7 +975,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Não estou simplesmente adiando tarefas. Estou adiando o desenvolvimento de características que gostaria de possuir, esperando que algum acontecimento futuro faça esse trabalho por mim."
+            "text": "Isso não significa que todas as conquistas produzam apenas benefícios temporários. Algumas mudanças externas melhoram significativamente a qualidade de vida e o bem-estar de maneira duradoura."
           }
         ]
       },
@@ -850,7 +984,27 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Mas, se não aprendo a exercitar a paciência enquanto enfrento dificuldades, por que deveria presumir que me tornarei paciente quando elas desaparecerem?"
+            "text": "O problema está em atribuir a elas a responsabilidade exclusiva pela construção de uma vida emocionalmente satisfatória."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "A procrastinação da transformação pessoal",
+        "inline": [
+          {
+            "type": "text",
+            "text": "A procrastinação da transformação pessoal"
+          }
+        ],
+        "id": "capitulo-6"
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Existe uma consequência particularmente interessante dessa expectativa depositada no futuro."
           }
         ]
       },
@@ -859,7 +1013,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Se não cultivo a humildade agora, o que me garante que ela sobreviverá às minhas conquistas?"
+            "text": "Ao acreditar que determinadas conquistas serão responsáveis por produzir uma versão melhor de si mesmo, alguém pode acabar adiando o desenvolvimento de qualidades que poderiam começar a ser cultivadas no presente."
           }
         ]
       },
@@ -868,7 +1022,20 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Se não aprendo a tratar bem as pessoas quando estou frustrado, até que ponto minha gentileza realmente faz parte dos valores que desejo cultivar?"
+            "text": "Trata-se do que pode ser chamado, metaforicamente, de "
+          },
+          {
+            "type": "strong",
+            "children": [
+              {
+                "type": "text",
+                "text": "procrastinação da transformação pessoal"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "."
           }
         ]
       },
@@ -877,7 +1044,88 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Talvez eu esteja esperando que o futuro me ensine coisas que poderia começar a aprender no presente."
+            "text": "Não é simplesmente o adiamento de tarefas ou objetivos. É o adiamento do desenvolvimento interior enquanto se espera que algum acontecimento externo crie as condições consideradas ideais."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "A paciência fica condicionada ao desaparecimento dos problemas."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "A gentileza fica condicionada à satisfação pessoal."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "A confiança fica condicionada à aparência."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "A alegria fica condicionada à realização de determinados desejos."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Nessa lógica, a transformação pessoal torna-se uma promessa constantemente transferida para o futuro."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Entretanto, se uma pessoa não aprende a exercitar a paciência enquanto enfrenta dificuldades, por que deveria presumir que se tornará paciente quando elas desaparecerem?"
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Se a humildade não é cultivada antes das conquistas, o que garante que ela sobreviverá ao sucesso?"
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Se o respeito pelas outras pessoas depende exclusivamente do próprio estado de humor, até que ponto esse respeito constitui um valor estável?"
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "A busca por melhores circunstâncias pode ser perfeitamente legítima. O equívoco está em esperar que elas realizem, sozinhas, um trabalho de desenvolvimento psicológico e moral."
           }
         ]
       },
@@ -890,14 +1138,14 @@ window.ROBB_POSTS = [
             "text": "A construção de um piso emocional"
           }
         ],
-        "id": "capitulo-6"
+        "id": "capitulo-7"
       },
       {
         "type": "p",
         "inline": [
           {
             "type": "text",
-            "text": "Quando digo que gostaria de ser a mesma pessoa em condições melhores ou piores, não estou defendendo uma espécie de imunidade emocional."
+            "text": "Buscar maior consistência de comportamento não significa desenvolver uma espécie de imunidade emocional."
           }
         ]
       },
@@ -906,7 +1154,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Não espero permanecer alegre diante de qualquer dificuldade, nem acredito que a tristeza, a irritação ou a insegurança representem necessariamente falhas de caráter."
+            "text": "As circunstâncias influenciam profundamente o bem-estar humano. Problemas financeiros, conflitos familiares, dificuldades profissionais, doenças e perdas podem afetar significativamente a disposição emocional de qualquer pessoa."
           }
         ]
       },
@@ -915,7 +1163,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "As circunstâncias influenciam nosso bem-estar. Problemas financeiros, questões de saúde, perdas e dificuldades pessoais podem afetar profundamente nossa disposição emocional."
+            "text": "Ignorar essa realidade seria reduzir a complexidade da experiência humana a uma simples questão de força de vontade."
           }
         ]
       },
@@ -924,7 +1172,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Ignorar essa realidade seria reduzir a complexidade da experiência humana a uma questão de força de vontade."
+            "text": "O objetivo não deveria ser permanecer alegre independentemente do que acontece, mas desenvolver uma base de valores e comportamentos capaz de resistir, dentro dos limites humanos, às oscilações das circunstâncias."
           }
         ]
       },
@@ -933,7 +1181,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "O que desejo é desenvolver algo que gosto de chamar de "
+            "text": "Essa base pode ser chamada de "
           },
           {
             "type": "strong",
@@ -955,7 +1203,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Uma base de comportamento e de valores que não desapareça completamente quando estou vivendo dias difíceis."
+            "text": "A expressão representa uma espécie de patamar mínimo de conduta que não depende exclusivamente da satisfação pessoal ou de acontecimentos favoráveis."
           }
         ]
       },
@@ -964,7 +1212,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Não preciso estar feliz para ser respeitoso. Não preciso estar particularmente confiante para tratar alguém com educação. Não preciso estar satisfeito com minha vida para reconhecer que as pessoas ao meu redor não são responsáveis pelas minhas frustrações."
+            "text": "Uma pessoa não precisa estar feliz para agir com respeito."
           }
         ]
       },
@@ -973,7 +1221,25 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Essa ideia se aproxima de um conceito da psicologia chamado "
+            "text": "Não precisa sentir-se particularmente confiante para tratar alguém com educação."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Não precisa estar satisfeita com a própria vida para reconhecer que os outros não são responsáveis por suas frustrações."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Essa ideia encontra uma conexão importante com o conceito de "
           },
           {
             "type": "strong",
@@ -986,7 +1252,7 @@ window.ROBB_POSTS = [
           },
           {
             "type": "text",
-            "text": ": a capacidade de lidar com experiências internas desconfortáveis e, ainda assim, orientar nossas ações de acordo com aquilo que consideramos importante."
+            "text": ", presente em abordagens contemporâneas da psicologia."
           }
         ]
       },
@@ -995,7 +1261,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Não se trata de eliminar emoções negativas, mas de aprender a conviver com elas sem permitir que determinem automaticamente todas as nossas atitudes."
+            "text": "A flexibilidade psicológica envolve a capacidade de lidar com experiências internas desconfortáveis, adaptar-se às demandas do contexto e orientar as próprias ações de acordo com valores considerados importantes."
           }
         ]
       },
@@ -1004,7 +1270,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Existe uma diferença entre sentir irritação e agir de maneira desrespeitosa. Entre experimentar insegurança e permitir que ela controle todas as nossas decisões."
+            "text": "Não se trata de eliminar emoções desagradáveis, mas de desenvolver uma relação mais consciente com elas."
           }
         ]
       },
@@ -1013,7 +1279,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Nem sempre posso escolher como vou me sentir."
+            "text": "Existe uma diferença entre sentir irritação e agir de maneira desrespeitosa."
           }
         ]
       },
@@ -1022,7 +1288,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Mas posso desenvolver, progressivamente, uma relação mais consciente com aquilo que sinto e com a maneira como escolho agir."
+            "text": "Entre experimentar insegurança e permitir que ela determine todas as decisões."
           }
         ]
       },
@@ -1031,7 +1297,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Gostaria que minha gentileza não fosse um privilégio reservado às pessoas que me encontram quando estou feliz."
+            "text": "Entre atravessar uma fase difícil e transformar o próprio sofrimento em justificativa para causar sofrimento aos outros."
           }
         ]
       },
@@ -1040,7 +1306,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Que minha confiança não estivesse inteiramente subordinada à roupa que estou usando."
+            "text": "Nesse sentido, a estabilidade desejável não está necessariamente nas emoções, que naturalmente oscilam, mas na capacidade de preservar determinados princípios mesmo diante dessas oscilações."
           }
         ]
       },
@@ -1048,17 +1314,13 @@ window.ROBB_POSTS = [
         "type": "p",
         "inline": [
           {
-            "type": "text",
-            "text": "Que minha humildade não existisse apenas enquanto ainda não tenho grandes motivos para me orgulhar."
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "inline": [
-          {
-            "type": "text",
-            "text": "Não quero depender exclusivamente de dias bons para oferecer o melhor de mim."
+            "type": "strong",
+            "children": [
+              {
+                "type": "text",
+                "text": "A consistência do caráter não exige a ausência de emoções negativas. Exige que essas emoções não sejam as únicas responsáveis pela direção do comportamento."
+              }
+            ]
           }
         ]
       },
@@ -1071,14 +1333,14 @@ window.ROBB_POSTS = [
             "text": "O caráter como construção cotidiana"
           }
         ],
-        "id": "capitulo-7"
+        "id": "capitulo-8"
       },
       {
         "type": "p",
         "inline": [
           {
             "type": "text",
-            "text": "Essa reflexão também me aproxima de uma ideia presente na filosofia de Aristóteles."
+            "text": "Muito antes das investigações contemporâneas sobre personalidade e comportamento, a filosofia já se dedicava à questão da formação do caráter."
           }
         ]
       },
@@ -1100,7 +1362,7 @@ window.ROBB_POSTS = [
           },
           {
             "type": "text",
-            "text": ", especialmente no Livro II, o filósofo defende que as virtudes morais são desenvolvidas por meio do hábito."
+            "text": ", especialmente no Livro II, Aristóteles apresenta a virtude moral como algo desenvolvido por meio do hábito."
           }
         ]
       },
@@ -1109,7 +1371,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Não nos tornamos virtuosos simplesmente por compreender intelectualmente o que é a virtude. Precisamos exercitá-la."
+            "text": "Nessa perspectiva, as pessoas não se tornam virtuosas simplesmente por compreenderem intelectualmente o significado das virtudes."
           }
         ]
       },
@@ -1118,7 +1380,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Nessa perspectiva, a generosidade é cultivada por meio de ações generosas. A coragem é desenvolvida pela prática de ações corajosas. O caráter é construído, progressivamente, pela maneira como agimos."
+            "text": "É necessário exercitá-las."
           }
         ]
       },
@@ -1127,7 +1389,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Isso modifica a forma como penso sobre meu próprio desenvolvimento."
+            "text": "A justiça é cultivada pela prática de ações justas. A coragem é desenvolvida por meio de ações corajosas. A temperança é construída pelo exercício da moderação."
           }
         ]
       },
@@ -1136,7 +1398,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Talvez eu não precise esperar tornar-me uma pessoa mais paciente para começar a praticar a paciência. Talvez não precise esperar sentir-me melhor para exercitar a gentileza."
+            "text": "O caráter, portanto, não é apenas aquilo que alguém deseja ser, mas também aquilo que aprende a manifestar por meio de suas ações."
           }
         ]
       },
@@ -1145,7 +1407,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "O comportamento que desejo cultivar pode ser também um dos caminhos para me tornar a pessoa que desejo ser."
+            "text": "Essa compreensão oferece um contraponto importante à ideia de que uma personalidade melhor surgirá naturalmente quando as circunstâncias se tornarem mais favoráveis."
           }
         ]
       },
@@ -1154,7 +1416,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Encontro uma reflexão semelhante no cristianismo, especialmente nas palavras de Paulo em Filipenses 4:11–13."
+            "text": "A prática da paciência não precisa começar depois que as dificuldades desaparecem."
           }
         ]
       },
@@ -1163,7 +1425,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Ao falar sobre suas experiências de abundância e necessidade, Paulo apresenta o contentamento como algo que aprendeu, sustentado por sua fé em Cristo, e não como uma consequência automática das condições em que vivia."
+            "text": "O exercício da gentileza não precisa aguardar um estado permanente de felicidade."
           }
         ]
       },
@@ -1172,7 +1434,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Essa passagem me chama a atenção justamente porque não ignora a existência das dificuldades."
+            "text": "O desenvolvimento da humildade não precisa esperar o momento em que ela será colocada à prova pelas conquistas."
           }
         ]
       },
@@ -1181,7 +1443,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Existe uma diferença entre viver em abundância e viver em necessidade. Mas Paulo não apresenta a prosperidade como condição indispensável para experimentar o contentamento."
+            "text": "As circunstâncias ordinárias da vida oferecem oportunidades constantes para a formação do caráter."
           }
         ]
       },
@@ -1190,36 +1452,27 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Essa perspectiva, embora fundamentada em uma compreensão espiritual da vida, dialoga com o questionamento que aquele vídeo despertou em mim."
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "inline": [
-          {
-            "type": "text",
-            "text": "Até que ponto estou permitindo que minhas circunstâncias definam aquilo que desejo cultivar interiormente?"
+            "text": "A transformação pessoal, nessa perspectiva, não é necessariamente o ponto de chegada de uma grande conquista, mas o resultado progressivo de inúmeras escolhas realizadas ao longo do caminho."
           }
         ]
       },
       {
         "type": "h2",
-        "text": "A pessoa que quero ser não precisa esperar",
+        "text": "A liberdade diante das circunstâncias",
         "inline": [
           {
             "type": "text",
-            "text": "A pessoa que quero ser não precisa esperar"
+            "text": "A liberdade diante das circunstâncias"
           }
         ],
-        "id": "capitulo-8"
+        "id": "capitulo-9"
       },
       {
         "type": "p",
         "inline": [
           {
             "type": "text",
-            "text": "Ainda quero conquistar muitas coisas."
+            "text": "A filosofia estoica também oferece uma contribuição relevante para essa discussão."
           }
         ]
       },
@@ -1228,7 +1481,20 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Quero melhorar minha aparência, crescer profissionalmente, alcançar estabilidade financeira e realizar objetivos que considero importantes."
+            "text": "No primeiro capítulo do "
+          },
+          {
+            "type": "em",
+            "children": [
+              {
+                "type": "text",
+                "text": "Manual"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": ", Epicteto estabelece uma distinção entre aquilo que depende de nós e aquilo que não depende inteiramente de nós."
           }
         ]
       },
@@ -1237,7 +1503,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Não acredito que exista uma contradição entre buscar melhores condições de vida e desenvolver uma relação mais saudável com as condições atuais."
+            "text": "Posses, reputação, aparência e diversas circunstâncias da vida não estão submetidas ao controle absoluto de uma pessoa."
           }
         ]
       },
@@ -1246,7 +1512,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "O problema está em confundir essas duas coisas."
+            "text": "Por outro lado, a maneira como ela interpreta acontecimentos, orienta suas escolhas e responde às experiências ocupa uma posição central no pensamento estoico."
           }
         ]
       },
@@ -1255,7 +1521,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Posso melhorar minha aparência sem condicionar toda a minha autoestima a ela. Posso desejar reconhecimento sem fazer dele a única medida do meu valor. Posso buscar uma vida mais confortável sem adiar indefinidamente o desenvolvimento do meu caráter."
+            "text": "Isso não significa negar a importância das condições externas ou defender uma indiferença absoluta diante da realidade."
           }
         ]
       },
@@ -1264,7 +1530,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "A garota daquele vídeo me fez perceber que talvez eu esteja esperando por conquistas que não são pré-requisitos para me tornar a pessoa que desejo ser."
+            "text": "Significa reconhecer os limites do próprio controle e questionar até que ponto a estabilidade interior deve ser entregue a acontecimentos inevitavelmente sujeitos a mudanças."
           }
         ]
       },
@@ -1273,7 +1539,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Não preciso esperar estar vivendo a melhor fase da minha vida para começar a desenvolver minha gentileza, minha paciência ou minha capacidade de lidar com frustrações."
+            "text": "Uma reflexão semelhante, embora fundamentada em uma perspectiva espiritual distinta, pode ser encontrada no cristianismo."
           }
         ]
       },
@@ -1282,7 +1548,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "E não escrevo isso como alguém que já encontrou a solução para essas questões."
+            "text": "Em Filipenses 4:11–13, Paulo descreve o contentamento como algo aprendido tanto em circunstâncias de abundância quanto de necessidade."
           }
         ]
       },
@@ -1291,7 +1557,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Escrevo justamente porque reconheço o quanto ainda sou influenciado por circunstâncias externas. O quanto meu humor pode mudar diante de pequenas frustrações. O quanto minha confiança, em determinados momentos, depende da maneira como acredito estar sendo percebido."
+            "text": "Sua experiência não apresenta a prosperidade como condição indispensável para o contentamento. A sustentação dessa disposição encontra-se, na perspectiva cristã, em sua fé em Cristo."
           }
         ]
       },
@@ -1300,7 +1566,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Mas começo a compreender que nenhuma conquista futura me isenta da responsabilidade de trabalhar essas questões no presente."
+            "text": "Tanto a reflexão estoica quanto a cristã, respeitadas suas diferenças filosóficas e espirituais, oferecem alternativas à ideia de que o equilíbrio interior precisa ser inteiramente produzido pelas condições exteriores."
           }
         ]
       },
@@ -1309,7 +1575,27 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Quero que minhas conquistas sejam uma extensão de quem estou me tornando, e não uma condição para finalmente começar a me tornar alguém."
+            "text": "Não se trata de eliminar a influência das circunstâncias, mas de impedir que elas ocupem uma posição absoluta na definição da própria existência."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Melhorar as circunstâncias não substitui melhorar o caráter",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Melhorar as circunstâncias não substitui melhorar o caráter"
+          }
+        ],
+        "id": "capitulo-10"
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Buscar melhores condições de vida é legítimo."
           }
         ]
       },
@@ -1318,7 +1604,7 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Quero que elas acrescentem algo à minha vida, sem que sejam inteiramente responsáveis por definir quem eu sou."
+            "text": "Desejar estabilidade financeira, reconhecimento profissional, saúde, conforto e satisfação com a própria aparência não representa necessariamente superficialidade."
           }
         ]
       },
@@ -1327,7 +1613,160 @@ window.ROBB_POSTS = [
         "inline": [
           {
             "type": "text",
-            "text": "Talvez uma das perguntas mais importantes que eu possa me fazer não seja apenas o que desejo conquistar, mas quem desejo ser enquanto ainda não conquistei."
+            "text": "Essas conquistas podem ampliar oportunidades, reduzir sofrimentos e contribuir significativamente para o bem-estar."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Entretanto, melhorar as circunstâncias e desenvolver o caráter são processos que, embora relacionados, não devem ser confundidos."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Uma pessoa pode prosperar financeiramente sem desenvolver maturidade emocional."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Pode adquirir reconhecimento sem aprender a lidar com críticas."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Pode conquistar uma aparência socialmente admirada sem construir uma relação saudável com a própria identidade."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Pode melhorar consideravelmente suas condições de vida sem necessariamente melhorar a maneira como trata aqueles que estão ao seu redor."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Por outro lado, o desenvolvimento da gentileza, da paciência, da humildade e do respeito não precisa ficar suspenso enquanto essas conquistas são perseguidas."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Talvez a grande questão não seja abandonar a busca por uma vida melhor, mas deixar de utilizar essa busca como justificativa para adiar a construção de uma personalidade mais equilibrada e de um caráter mais consistente."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "As conquistas podem ampliar possibilidades, oferecer novas experiências e transformar a realidade de alguém."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Mas seria desejável que encontrassem uma pessoa que já estivesse trabalhando na construção das qualidades necessárias para lidar com elas."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Que a confiança não dependesse exclusivamente da aparência."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Que a gentileza não fosse um privilégio reservado àqueles que encontram alguém em seus melhores dias."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Que a humildade não existisse apenas enquanto não houvesse grandes motivos para o orgulho."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Que a alegria não precisasse aguardar permanentemente a chegada de circunstâncias ideais."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "A jovem apresentada no início deste texto oferece uma representação interessante dessa possibilidade. Independentemente de tudo aquilo que possa ter acontecido em sua trajetória, as imagens sugerem que determinadas características não precisaram esperar pela transformação física para se manifestar."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "O corpo mudou, mas aquela espontaneidade aparentemente já existia."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Talvez as conquistas mais significativas sejam justamente aquelas capazes de acrescentar algo à identidade de uma pessoa sem precisar assumir toda a responsabilidade pela sua construção."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Afinal, mais importante do que perguntar o que alguém deseja conquistar talvez seja perguntar quem essa pessoa pretende ser enquanto ainda não conquistou."
           }
         ]
       },
@@ -1339,7 +1778,7 @@ window.ROBB_POSTS = [
             "children": [
               {
                 "type": "text",
-                "text": "Afinal, se a pessoa que quero ser só pode existir quando tudo estiver dando certo, até que ponto ela realmente faz parte de mim?"
+                "text": "Se determinadas virtudes só conseguem existir quando as circunstâncias são favoráveis, até que ponto elas realmente fazem parte do caráter?"
               }
             ]
           }
@@ -1357,18 +1796,18 @@ window.ROBB_POSTS = [
             "text": "Referências e leituras complementares"
           }
         ],
-        "id": "capitulo-9"
+        "id": "capitulo-11"
       },
       {
         "type": "h3",
-        "text": "Psicologia e comportamento",
+        "text": "Psicologia e comportamento humano",
         "inline": [
           {
             "type": "text",
-            "text": "Psicologia e comportamento"
+            "text": "Psicologia e comportamento humano"
           }
         ],
-        "id": "capitulo-10"
+        "id": "capitulo-12"
       },
       {
         "type": "list",
@@ -1590,13 +2029,13 @@ window.ROBB_POSTS = [
                 "children": [
                   {
                     "type": "text",
-                    "text": "Happier"
+                    "text": "Happier: Learn the Secrets to Daily Joy and Lasting Fulfillment"
                   }
                 ]
               },
               {
                 "type": "text",
-                "text": ". 2007. Leitura complementar sobre felicidade e expectativas relacionadas às conquistas."
+                "text": ". 2007."
               }
             ]
           }
@@ -1611,7 +2050,7 @@ window.ROBB_POSTS = [
             "text": "Filosofia e espiritualidade"
           }
         ],
-        "id": "capitulo-11"
+        "id": "capitulo-13"
       },
       {
         "type": "list",
@@ -1641,23 +2080,50 @@ window.ROBB_POSTS = [
             "inline": [
               {
                 "type": "text",
-                "text": "Bíblia Sagrada. Filipenses 4:11–13 — Contentamento em diferentes circunstâncias."
+                "text": "EPICTETO. "
+              },
+              {
+                "type": "em",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Manual (Enchiridion)"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": ". Capítulo I — A distinção entre aquilo que depende e aquilo que não depende de nós."
+              }
+            ]
+          },
+          {
+            "inline": [
+              {
+                "type": "text",
+                "text": "BÍBLIA SAGRADA. Filipenses 4:11–13 — O contentamento em diferentes circunstâncias."
               }
             ]
           }
         ]
       },
       {
+        "type": "h3",
+        "text": "Nota conceitual",
+        "inline": [
+          {
+            "type": "text",
+            "text": "Nota conceitual"
+          }
+        ],
+        "id": "capitulo-14"
+      },
+      {
         "type": "p",
         "inline": [
           {
-            "type": "em",
-            "children": [
-              {
-                "type": "text",
-                "text": "Nota: expressões como “confiança emprestada”, “efeito amplificador das conquistas”, “piso emocional” e “procrastinação da transformação pessoal” são formulações metafóricas utilizadas neste ensaio para desenvolver a reflexão, e não denominações de teorias psicológicas formalmente estabelecidas."
-              }
-            ]
+            "type": "text",
+            "text": "As expressões “confiança emprestada”, “efeito amplificador das conquistas”, “procrastinação da transformação pessoal” e “piso emocional” são construções metafóricas utilizadas neste ensaio para interpretar determinados comportamentos. Não representam denominações de teorias psicológicas formalmente estabelecidas."
           }
         ]
       }
